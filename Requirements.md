@@ -1,0 +1,1 @@
+See: [MyaViewer Requirements](https://github.com/JeffersonLab/WAVE/raw/master/doc/myaviewer_ug_markup.docx)
