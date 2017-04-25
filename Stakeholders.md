@@ -1,13 +1,13 @@
 # Key Users
 ## Operations
-* Operators
-* Crew Chiefs
+* Run the machine
+* Initial Troubleshooting
 ## Technical System Owners
 * Hot Checkout
 * Maintenance
 * Monitoring
 ## Management / Decision Makers
-* Operability / Reliability Group
+* Operability / Reliability Studies
 ## Hall Staff
-* Hall Components
-* Accelerator Components
+* Monitoring
+* Troubleshooting
