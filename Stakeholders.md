@@ -3,7 +3,11 @@
 * Operators
 * Crew Chiefs
 ## Technical System Owners
-* Clyde
-* Trent
+* Hot Checkout
+* Maintenance
+* Monitoring
 ## Management / Decision Makers
 * Operability / Reliability Group
+## Hall Staff
+* Hall Components
+* Accelerator Components
