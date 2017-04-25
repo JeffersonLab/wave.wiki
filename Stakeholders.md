@@ -1,4 +1,3 @@
-# Key Users
 ## Operations
 * Run the machine
 * Initial Troubleshooting
