@@ -1,3 +1,10 @@
+# Overview
+
+The Web Archive Viewer Expositor (WAVE) is a replacement for the MyaViewer and is motivated primary by the following:
+
+1. MyaViewer runs only on 32-bit Red Hat Enterprise Linux systems connected to the Operations network.  A web based viewer could be used from anywhere, including mobile devices.
+1. MyaViewer is a legacy TCL/TK application and there is no desire to maintain and extend it.
+
 # Core Project Tenets:
 1. Signals (History Data)
 1. Events 
