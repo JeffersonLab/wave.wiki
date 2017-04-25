@@ -1,3 +1,3 @@
 # Key Users
-    * Clyde
-    * Trent
+* Clyde
+* Trent
