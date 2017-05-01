@@ -1,11 +1,17 @@
-## 1: View Single Signal in Historic Interval
+## 1: Generate Archive Chart
+View single signal in an interval from the past (historic data).
 
-## 2. View Multiple Signals in Historic Interval (Tiled)
+## 2: Generate Strip Chart
+View signal data from EPICS + Archiver and update at 1Hz.
 
-## 3. View Multiple Signals in Historic Interval (Common Y Axis)
+## 3: Multiple Signals Tiled
+View multiple signals tiled (stacked in separate charts).
 
-## 4. View Multiple Signals in Historic Interval (Common Y Axis of Percent Change)
+## 4: Multiple Signals Common Y Axis
+View multiple signals on the same chart with a common Y axis of native metric.
 
-## 5. View Multiple Signals in Historic Interval (Multiple Y Axes)
+## 5: Multiple Signals Common Y Axis of Percent Change
+View multiple signals on the same chart with a common Y axis of percent change.
 
-## 6. View Signal Data From EPICS + Archiver
+## 6: Multiple Signals Multiple Y Axes
+View multiple signals on the same chart with multiple Y axes.
