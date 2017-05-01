@@ -1,4 +1,7 @@
-WAVE is based on the previous MyaViewer.
+WAVE is based on the previous MyaViewer and the core requirement is to provide a similar set of features.  Additional requirements include:
+
+   * Web-Based
+   * Not TCK/TK
 
 
 ## See
