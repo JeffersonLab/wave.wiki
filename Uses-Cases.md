@@ -1,4 +1,4 @@
-# Use Cases
+# Core Use Cases
 * Run the machine
 * Monitoring
 * Logbook Content
