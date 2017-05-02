@@ -1,4 +1,4 @@
-# Core Use Cases
+# Core Use Cases (Reasons to use tool)
 * Run the machine
 * Monitoring
 * Logbook Content
@@ -9,7 +9,7 @@
 * Exploratory data analysis (export data)
 
 
-# Application Features / Use Cases
+# Application Features / Use Cases (What does the tool do)
 ## 1: Generate Archive Chart
 View single signal in an interval from the past (historic data).
 
@@ -29,3 +29,5 @@ View multiple signals on the same chart with a common Y axis of percent change.
 View multiple signals on the same chart with multiple Y axes.
 
 ## 7: Correlation Chart
+
+## 8. Universal wave form viewer
