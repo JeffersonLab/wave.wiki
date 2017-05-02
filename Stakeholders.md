@@ -9,8 +9,6 @@
 # Engineering
 ## Technical System Owners
 * CRYO, I&C, RF, Vacuum, RadCon, Safety
-## Management / Decision Makers
-* Operability / Reliability Studies
 # Physics
 ## Hall Staff
 
@@ -22,3 +20,4 @@
 * Hot Checkout
 * Run the machine
 * Initial Troubleshooting
+* Operability / Reliability Studies
