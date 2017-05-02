@@ -11,13 +11,3 @@
 * CRYO, I&C, RF, Vacuum, RadCon, Safety
 # Physics
 ## Hall Staff
-
-
-# Use Cases
-* Monitoring
-* Troubleshooting
-* Maintenance
-* Hot Checkout
-* Run the machine
-* Initial Troubleshooting
-* Operability / Reliability Studies
