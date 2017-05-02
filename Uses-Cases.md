@@ -1,3 +1,14 @@
+# Use Cases
+* Run the machine
+* Monitoring
+* Logbook Content
+* Troubleshooting
+* Maintenance
+* Hot Checkout
+* Decision Maker Analysis
+
+
+# Features
 ## 1: Generate Archive Chart
 View single signal in an interval from the past (historic data).
 
@@ -15,3 +26,5 @@ View multiple signals on the same chart with a common Y axis of percent change.
 
 ## 6: Multiple Signals Multiple Y Axes
 View multiple signals on the same chart with multiple Y axes.
+
+## 7: Correlation Chart
