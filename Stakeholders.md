@@ -1,6 +1,8 @@
 ## Operations
 * Run the machine
 * Initial Troubleshooting
+## Science Support
+* LASO / CASA / CIS / Jay
 ## Technical System Owners
 * Hot Checkout
 * Maintenance
