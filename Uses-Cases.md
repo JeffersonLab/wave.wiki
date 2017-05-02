@@ -6,9 +6,10 @@
 * Maintenance
 * Hot Checkout
 * Decision Maker Analysis
+* Exploratory data analysis (export data)
 
 
-# Features
+# Application Features / Use Cases
 ## 1: Generate Archive Chart
 View single signal in an interval from the past (historic data).
 
