@@ -1,5 +1,5 @@
 # Introduction
-In order to obtain MYA archiver data on the web we've created a web service that serves up the data.  To start we simply wrap calls around the command line tools myget, mySampler, and mystats (one uses camelCase and the others don't).  The web service is located at:
+In order to obtain MYA archiver data on the web we've created a web service that serves up the data.  To start we simply wrap calls around the command line tools myget, mySampler, and myStats (two use camelCase and the other does not).  The web service is located at:
 
 * [myawebtest](http://myawebtest.acc.jlab.org) - test server
 * [myaweb](http://myaweb.acc.jlab.org) - production server
@@ -10,4 +10,6 @@ The parameters mimic the command line tools (no hyphen / dash though).  The resp
 # Example
 A web form provides an easy way to build queries for later incorporation into an application for programmatic access:
 
-* [myget span form](http://myawebtest.acc.jlab.org/myget/span.html)
+* [myget span form](http://myaweb.acc.jlab.org/myget/span.html)
+* [mySampler form](http://myaweb.acc.jlab.org/mySampler/index.html)
+* [myStats form](http://myaweb.acc.jlab.org/myStats/index.html)
