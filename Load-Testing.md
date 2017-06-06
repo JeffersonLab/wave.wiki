@@ -4,6 +4,8 @@ This is an outline of load and stress testing design.  It is based on [Load Test
 
 The below represents a first pass at identifying metrics and performance requirements.  We'll need to discuss this further and refine the plan.
 
+Since we're mainly concerned with the data services at this point (epicsweb, myaweb myget, etc.) there are essentially two dimensions to being busy, the number of clients and the size of the request.  I think it makes sense to test along the mixture of single client/large request -> medium number of clients / medium requests -> lots of clients / small requests.  This shows up throughout the below outline.
+
 ## Identify Performance Acceptance Criteria (POSSIBLE IDEAS)
  - myaweb (myget):
    - Min average throughput
