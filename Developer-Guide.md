@@ -7,8 +7,7 @@ The client side JavaScript code is organized into classes.   The following diagr
 
 ![Alt text](https://g.gravizo.com/source/svg?https%3A%2F%2Fraw.githubusercontent.com%2FJeffersonLab%2Fwave%2Fmaster%2Fdoc%2Fclient.umlgraph)
 
-[How to Edit Diagram](https://github.com/TLmaK0/gravizo)   
-[More UMLGraph Info](https://www.spinellis.gr/umlgraph)
+Diagram is written in UMLGraph syntax so that it can be easily updated by anyone.  It can be edited [here](https://github.com/JeffersonLab/wave/blob/master/doc/client.umlgraph).  Diagram is generated dynamically by web service [here](http://www.gravizo.com/).  More information about UMLGraph can be found [here](https://www.spinellis.gr/umlgraph).
 
 # Server Side (Web Services / Server)
 
