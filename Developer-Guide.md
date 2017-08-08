@@ -5,7 +5,7 @@ The WAVE application is a client-server web application and utilizes multiple we
 The client side JavaScript code is organized into classes.   The following diagram shows the class relationships:
 
 
-![Alt text](https://g.gravizo.com/source/svg/custom_marker1?https%3A%2F%2Fraw.githubusercontent.com%2FJeffersonLab%2Fwave%2Fmaster%2Fdoc%2Fclient.umlgraph)
+![Alt text](https://g.gravizo.com/source/svg?https%3A%2F%2Fraw.githubusercontent.com%2FJeffersonLab%2Fwave%2Fmaster%2Fdoc%2Fclient.umlgraph)
 
 [How to Edit Diagram](https://github.com/TLmaK0/gravizo)   
 [More UMLGraph Info](https://www.spinellis.gr/umlgraph)
