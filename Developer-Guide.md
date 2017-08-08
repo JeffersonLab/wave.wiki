@@ -5,31 +5,14 @@ The WAVE application is a client-server web application and utilizes multiple we
 The client side JavaScript code is organized into classes.   The following diagram shows the class relationships:
 
 
-![Alt text](https://g.gravizo.com/svg?
-  digraph G {
-    aize ="4,4";
-    main [shape=box];
-    main -> parse [weight=8];
-    parse -> execute;
-    main -> init [style=dotted];
-    main -> cleanup;
-    execute -> { make_string; printf}
-    init -> make_string;
-    edge [color=red];
-    main -> printf [style=bold,label="100 times"];
-    make_string [label="make a string"];
-    node [shape=box,style=filled,color=".7 .3 1.0"];
-    execute -> compare;
-  }
-)    
-
-
-![Alt text](https://g.gravizo.com/source/svg?/**
- *
- */
+![Alt text](https://g.gravizo.com/source/svg/custom_marker1?https%3A%2F%2Fraw.githubusercontent.com%2FJeffersonLab%2Fwave%2Fmaster%2FREADME.md)
+<details> 
+<summary></summary>
+custom_mark1
 class Viewer
 class ArchiveViewer extends Viewer {}
-)    
+custom_mark1
+</details>
 
 [How to Edit Diagram](https://github.com/TLmaK0/gravizo)   
 [More UMLGraph Info](https://www.spinellis.gr/umlgraph)
