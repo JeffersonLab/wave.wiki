@@ -5,6 +5,9 @@ JMYAPI has a [toLocalDT()](https://github.com/JeffersonLab/jmyapi/blob/d96d74ac0
 
 The myquery app leverages jmyapi, so the myquery container System Timezone should match mycontainer and generally should be "America/New_York".
 
+# Timezone handling in Browsers
+Historically time zone handling in browsers has been terrible.  The browser provided JavaScript [Date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date) API was aware of it's current local time and offset, but not necessarily the full zone rules (database/history of rules) so no mechanism to figure out what was or would be.   Recently it's improved, but still is bad.   The [toLocaleDate()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/toLocaleString) method wraps a new Intl obj to allow converting from a Date to a String formatted in a different time zone.  However, you still can't create a new Date object and specify the time zone, it's always assumed browser local time (or optionally UTC).
+
 # Testing
 In order to test the use case of a user traveling to another country and then wanted to view archiver data, we need to be able to run a test web browser in a container or virtual machine that has the timezone set to something other than "America/New_York", for example with `TZ=America/Santiago`.   The most straight forward is to simply spin up a test container with alternate timezone, launch firefox from within the container, and then forward the display via X-Windows.  This is especially straight forward if developing on a Linux host as they already have a built-in X-Server.  On Windows you need to install an X-Server.
 
